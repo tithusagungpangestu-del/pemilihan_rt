@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "270031318073",
+    "project_id": "pemilihan-rt-8e1d5",
+    "storage_bucket": "pemilihan-rt-8e1d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:270031318073:android:1a1d6b14f0593d1a7b71e8",
+        "android_client_info": {
+          "package_name": "com.rtrw.pemilihan_rt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIeai1-RqgdPIN6ASbWNB6CAg3sXMuX1g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
